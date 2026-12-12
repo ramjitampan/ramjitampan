@@ -3,7 +3,7 @@
 🎓 **Information Technology Student** at Universitas Negeri Padang  
 💻 **Multidisciplinary Creator** | Programmer, Video Editor, Graphic Designer, Photographer
 
-![Banner](https://github.com/user-attachments/assets/92133555-907e-4022-8859-8958be303329)
+![Banner]([https://github.com/user-attachments/assets/92133555-907e-4022-8859-8958be303329](https://github.com/ramjitampan/ramjitampan/blob/main/image.png))
 
 ---
 
