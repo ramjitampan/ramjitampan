@@ -1,27 +1,26 @@
-
-<!-- SLEEPSKING / GITHUB PROFILE -->
-
 <div align="center">
 
   <img src="https://github.com/ramjitampan/ramjitampan/blob/main/image.png" width="100%" alt="SLEEPSKING Banner" />
 
   <br><br>
 
-  <a href="https://portofoliohamonagan.my.id">
-    <img src="https://img.shields.io/badge/PORTFOLIO-FFC107?style=for-the-badge&logo=firefoxbrowser&logoColor=black" />
-  </a>
-  <a href="https://www.instagram.com/rara_rajarasis">
-    <img src="https://img.shields.io/badge/INSTAGRAM-181818?style=for-the-badge&logo=instagram&logoColor=FFC107" />
-  </a>
-  <a href="https://pinterest.com/junfarisramji">
-    <img src="https://img.shields.io/badge/PINTEREST-181818?style=for-the-badge&logo=pinterest&logoColor=FFC107" />
-  </a>
+ 
+<a href="https://www.tiktok.com/@sintax.error.100">
+  <img src="https://img.shields.io/badge/TIKTOK-FFC107?style=for-the-badge&logo=tiktok&logoColor=black" />
+</a>
+<a href="https://www.instagram.com/rara_rajarasis">
+  <img src="https://img.shields.io/badge/INSTAGRAM-181818?style=for-the-badge&logo=instagram&logoColor=FFC107" />
+</a>
+<a href="https://pinterest.com/junfarisramji">
+  <img src="https://img.shields.io/badge/PINTEREST-181818?style=for-the-badge&logo=pinterest&logoColor=FFC107" />
+</a>
 
   <br>
 
   <h3>A little bit of code, a little bit of chaos.</h3>
 
-  <sub>DEVELOPER / DESIGNER / DIGITAL CREATOR</sub>
+  
+<sub>FRONTEND DEVELOPER / CREATIVE TECHNOLOGIST / INFORMATICS STUDENT</sub>
 
 </div>
 
@@ -72,132 +71,126 @@ interests:
 status: open to opportunities
 ```
 
+
+
 ---
 
 ## 02 / stuff i've built
 
-A little collection of things I've built, experimented 
+A little collection of things I've made, experimented 
 with, and learned from along the way.
 
-### My little corner of the internet
-
-<a href="https://portofoliohamonagan.my.id">
-  <img align="right" width="340" src="https://github.com/ramjitampan/ramjitampan/blob/4d3cd8dad5bf6912495e2c6b18530b75138e2e29/image_836fb72.jpeg" alt="Personal Portfolio" />
-</a>
-
-My personal portfolio. A digital home for my development 
-projects, creative work, and everything in between.
-
-Built to reflect who I am, both as a developer 
-and as a creative person.
-
-`Web Development` `UI/UX` `Personal Project`
-
-[Take a look ↗](https://portofoliohamonagan.my.id)
-
-<br clear="all" />
-
-### Yukihana
-
-<img align="right" width="340" src="./assets/yukihana.png" alt="Yukihana Project" />
-
-A personal project exploring the intersection of 
-artificial intelligence, software development, 
-and digital companionship.
-
-Yukihana is my experimental take on a personal 
-AI assistant with its own identity and personality.
-
-Still evolving, one experiment at a time.
-
-`AI Assistant` `Experimental` `Personal Project`
-
-<sub>Work in progress.</sub>
-
-<br clear="all" />
-
-### Gajah Berlian Sports Hall
-
-<a href="https://github.com/ramjitampan/gajahberliansporthall">
-  <img align="right" width="340" src="./assets/gajah-berlian.png" alt="Gajah Berlian Sports Hall" />
-</a>
-
-A sports venue booking platform built as part 
-of a university team project.
-
-I worked on the frontend, focusing on responsive 
-interfaces, visual consistency, and a straightforward 
-booking experience.
-
-`React` `Frontend` `UI/UX`
-
-[Check the code ↗](https://github.com/ramjitampan/gajahberliansporthall)
-
-<br clear="all" />
-
-### Keeping things on track
-
-<img align="right" width="340" src="./assets/monitoring.png" alt="Operational Monitoring Systems" />
-
-Two operational monitoring systems developed during 
-my industrial internship at PT Telkom Akses.
-
-The projects focused on fuel consumption monitoring 
-and cash management, helping organize operational 
-data into more accessible digital systems.
-
-`Laravel` `MySQL` `Web Development`
-
-<sub>Industrial internship / 2026</sub>
-
-<br clear="all" />
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <img src="./assets/yukihana.png" width="100%" alt="Yukihana" />
+      <h3>yukihana</h3>
+      <p>
+        A personal AI assistant with its own identity 
+        and personality. My little experiment with 
+        AI and creative technology.
+      </p>
+      <code>AI Assistant</code>
+      <code>Experimental</code>
+      <br><br>
+      <sub>still cooking...</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/ramjitampan/gajahberliansporthall">
+        <img src="./assets/gajah-berlian.png" width="100%" alt="Gajah Berlian Sports Hall" />
+      </a>
+      <h3>gajah berlian</h3>
+      <p>
+        A sports venue booking platform built with 
+        my university team. I worked on the frontend 
+        and the overall user experience.
+      </p>
+      <code>React</code>
+      <code>Frontend</code>
+      <br><br>
+      <a href="https://github.com/ramjitampan/gajahberliansporthall">
+        peek at the code ↗
+      </a>
+    </td>
+    <td width="33%" valign="top">
+      <img src="./assets/monitoring.png" width="100%" alt="Operational Monitoring Systems" />
+      <h3>keeping things on track</h3>
+      <p>
+        Fuel and cash monitoring systems developed 
+        during my internship at PT Telkom Akses. 
+        Making everyday operations a little simpler.
+      </p>
+      <code>Laravel</code>
+      <code>MySQL</code>
+      <br><br>
+      <sub>internship / 2026</sub>
+    </td>
+  </tr>
+</table>
 
 <div align="center">
-  <sub>Always building, always learning, occasionally sleeping.</sub>
+  <sub>more stuff coming whenever i'm not asleep.</sub>
+</div>
+
+<br>
+
+<div align="center">
+  <a href="https://portofoliohamonagan.my.id">
+    <img src="https://github.com/ramjitampan/ramjitampan/blob/404a2415f964dbff8ced2d9696df6de8e07a80a1/image_836fb72.jpeg?raw=true" width="100%" alt="HamonanganProject Portfolio" />
+  </a>
 </div>
 
 ---
 
+
+
+
+
 ## 03 / my toolbox
+### programming languages
+<img src="https://skillicons.dev/icons?i=js,cpp,c,python,rust,dart,php&theme=dark" />
 
-Some tools I work with, and others I'm still getting 
-to know.
+### web development
 
-**Programming Languages**
+<img src="https://skillicons.dev/icons?i=html,css,react,vite,tailwind,bootstrap,nodejs,mongodb,laravel,mysql&theme=dark" />
 
-<img src="https://skillicons.dev/icons?i=js,python,cpp,java,php&theme=dark" />
+### creative & design
 
-**Web Development**
+<img src="https://skillicons.dev/icons?i=ps,figma&theme=dark" />
 
-<img src="https://skillicons.dev/icons?i=html,css,react,vite,tailwind,nodejs,laravel,mysql&theme=dark" />
+### development environment
 
-**Creative & Design**
+<img src="https://skillicons.dev/icons?i=git,github,vscode,cmake,linux,postman,flutter,bash,powershell,npm&theme=dark" />
 
-<img src="https://skillicons.dev/icons?i=ps,ai,pr,ae,figma,blender&theme=dark" />
+### currently learning
 
-**Development Tools**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark" />
+<img src="https://skillicons.dev/icons?i=go,blender,ai,pr,ae&theme=dark" />
 
 ---
+
+
 
 ## 04 / behind the code
 
-A little look at what happens behind the scenes.
+A little peek into my coding journey.
 
 <div align="center">
 
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=ramjitampan&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FFC107&icon_color=FFC107&text_color=C9D1D9" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ramjitampan&theme=great_gatsby" alt="GitHub Activity" />
 
-  <img width="49%" src="https://streak-stats.demolab.com?user=ramjitampan&hide_border=true&background=0D1117&ring=FFC107&fire=FFC107&currStreakLabel=FFC107&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ramjitampan&theme=great_gatsby" alt="GitHub Stats" />
 
-  <br><br>
-
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ramjitampan&bg_color=0D1117&color=FFC107&line=FFC107&point=FFFFFF&area=true&hide_border=true" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ramjitampan&theme=great_gatsby" alt="Top Languages" />
 
 </div>
 
+<div align="center">
+  <sub>Less talk, more building. Occasionally sleeping.</sub>
+</div>
+
 ---
+
+
 
 ## 05 / let's talk
 
@@ -209,8 +202,8 @@ A little look at what happens behind the scenes.
 
   <br><br>
 
-  <a href="https://portofoliohamonagan.my.id">
-    <img src="https://img.shields.io/badge/WEBSITE-FFC107?style=for-the-badge&logo=firefoxbrowser&logoColor=black" />
+  <a href="mailto:junfarisramji@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-FFC107?style=for-the-badge&logo=gmail&logoColor=black" />
   </a>
   <a href="https://www.instagram.com/rara_rajarasis">
     <img src="https://img.shields.io/badge/INSTAGRAM-181818?style=for-the-badge&logo=instagram&logoColor=FFC107" />
@@ -235,3 +228,4 @@ A little look at what happens behind the scenes.
   <sub>© 2026 SLEEPSKING / MADE WITH PERSONALITY.</sub>
 
 </div>
+
